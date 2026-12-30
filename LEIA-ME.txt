@@ -1,0 +1,11 @@
+PROVOLTI — SITE INSTITUCIONAL
+Abra index.html no navegador ou envie todos os arquivos da pasta para a hospedagem.
+Estrutura:
+- index.html: página principal
+- sobre.html: página Sobre
+- privacidade.html: Política de Privacidade (modelo inicial)
+- termos.html: Termos de Uso (modelo inicial)
+- assets/style.css e assets/script.js
+O layout usa Bootstrap 5.3.3 e Bootstrap Icons via CDN.
+As fotos são carregadas do Unsplash por URL e devem ser conferidas antes da publicação.
+Antes de anunciar no Google Ads, revise os textos legais, confirme as informações e adicione/valide as ferramentas de medição e consentimento que realmente utilizar.
